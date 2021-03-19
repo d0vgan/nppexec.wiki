@@ -1,1 +1,1 @@
-Welcome to the NppExec wiki!
+Welcome to the NppExec wiki (test version)!
